@@ -29,7 +29,7 @@ cat examples/targets.txt | scopeguard filter examples/scope.txt > in-scope.txt
 python -m pytest -q
 ```
 
-Python 3.9+, standard library only (pytest for the tests).
+Written for Python 3.9+ and tested in CI on 3.11 and 3.13. Standard library only (pytest for the tests).
 
 ### Scope file
 
