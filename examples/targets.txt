@@ -1,0 +1,27 @@
+# Typical recon output plus the cases that slip past naive string matching.
+https://api.example.com/v1/users
+example.com
+https://example.com/admin/login
+https://example.com/public/../admin
+https://example.com/%61dmin
+blog.example.com
+vpn.corp.example.com
+a.b.c.example.com
+notexample.com
+example.com.evil.test
+https://example.com@evil.test/
+https://evil.test\@example.com/
+EXAMPLE.COM.
+https://app.example.net/api/orders
+https://app.example.net/api/../internal
+http://app.example.net/api/orders
+shop.example.org:8443
+shop.example.org:8080
+203.0.113.50
+203.0.113.7
+http://[::ffff:203.0.113.7]/
+198.51.100.1
+http://2130706433/
+http://0x7f.1/
+https://example.com/admin;jsessionid=1
+https://example.com/%2561dmin

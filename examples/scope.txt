@@ -1,0 +1,11 @@
+# Example scope for a fictional programme. All names use reserved example domains.
+in   *.example.com
+in   example.com
+in   https://app.example.net/api/*
+in   shop.example.org:443,8443
+in   203.0.113.0/24
+
+out  blog.example.com            # third-party hosted
+out  *.corp.example.com          # internal, explicitly excluded
+out  example.com/admin           # admin panel excluded
+out  203.0.113.7                 # shared load balancer
